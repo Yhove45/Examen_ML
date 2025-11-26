@@ -1,0 +1,12 @@
+# Ignorar el entorno virtual de Python
+venv/
+.venv/
+
+# Ignorar datos
+data/
+*.parquet
+*.csv
+
+# Ignorar archivos de configuración de sistema o cache
+__pycache__/
+.DS_Store
